@@ -58,7 +58,7 @@
 .osNameText {
     text-align: center;
     font-weight: 600;
-    font-size: 1.5em;
+    font-size: 1.4em;
 }
 
 .osVersionWrapper {
@@ -111,10 +111,6 @@ a {
     width: 7em;
 
     text-align: center;
-}
-    
-.osNameText {
-    font-size: 1.5em;
 }
 
 .tag {
