@@ -125,4 +125,11 @@ const onBeforeLeave = scrollPromise.pending
 <style lang="scss">
 @use '../../../emiyl-theme/styles/index.scss';
 @use '../../../emiyl-theme/styles/palette.scss';
+
+@media screen and (max-width: 740px) {
+  .optionsWrapper .hoverOn.show740 {
+    display: inline-block !important;
+    position: relative !important;
+  }
+}
 </style>
