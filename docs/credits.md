@@ -100,9 +100,7 @@ If I forgot you here, contact me and I'll add your name.
   + ipsw.dev
   + theapplewiki.com
   
-  + DhinakG
   + Converseallstar95
-  + nicolas17
   + TheMasterOfMike
   + nyuszika7h
   + 23 Aaron
@@ -115,6 +113,38 @@ If I forgot you here, contact me and I'll add your name.
   + Siguza
   + pierre_blzqz
   + Bentheminernz
+
+  And the following Hack Different contributors:
+  + rickmark
+  + Fahrenheit
+  + 0xilis
+  + beerpiss
+  + eatingurtoes
+  + hydrationMan
+  + Naville
+  + kpwn
+  + matteyeux
+  + jndok
+  + 0x41c
+  + ronyrus
+  + sferrini
+  + citrusui
+  + dducdat
+  + jeanthom
+  + jonpalmisc
+  + cxnder
+  + 0x8ff
+  + CRKatri
+  + jevinskie
+  + VelocityDesign
+  + TheRealKeto
+  + landaire
+  + mwoolweaver
+  + iMokhles
+  + spotlightishere
+  + TrungNguyen1909
+  + mateeuslinno
+  + Azure-Agst
 </pre>
 
 AppleDB is not affiliated with Apple Inc.
